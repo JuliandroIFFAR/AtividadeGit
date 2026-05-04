@@ -36,9 +36,10 @@ Instrução 10 (BRCH: rev):
 $ git commit -am "alteração de introducao e desenvolvimento modificado 1 linha na Brch:revisao"
 
 ------------------------------------------------
-Instrução 11(BRCH: rev):
+Instrução 11 - 12(BRCH: rev):
 git commit -am "Adicionando comandos.txt 2"
 git checkout desenvolvimento
+(BRCH: desenv)
 $ git commit -am "adicionando comandos.txt3"
 $ git merge revisao
 RESULTADO DO COMANDO ACIMA:
@@ -49,7 +50,10 @@ CONFLICT (content): Merge conflict in comandos.txt
 Auto-merging desenvolvimento.txt
 CONFLICT (content): Merge conflict in desenvolvimento.txt
 Automatic merge failed; fix conflicts and then commit the result.
-
-
-
+$ git status
+$ git commit -am "Commit para arrumar o conflito de merge"
+[desenvolvimento e098647] Commit para arrumar o conflito de merge
+$ git merge revisao
+Already up to date.
 ------------------------------------------------
+Instrução 13 (BRCH: desenv):
