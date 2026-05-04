@@ -28,5 +28,5 @@ git status
 git commit -am "Alterações em cada arquivo pela Brch:desenvolvimento"
 ------------------------------------------------
 Instrução 9 (BRCH: rev):
-
+$ git commit -am "enviando comandos.txt atualizado" (para trocar de branch ainda na desenv)
 ------------------------------------------------
