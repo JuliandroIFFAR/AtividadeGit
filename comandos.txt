@@ -23,7 +23,10 @@ Instrução 7:
 git checkout desenvolvimento
 Em cada arquivo: "Adicionando 1 linha em cada arquivo"
 ------------------------------------------------
-Instrução 8:
+Instrução 8 (BRCH: desenv):
 git status
+git commit -am "Alterações em cada arquivo pela Brch:desenvolvimento"
+------------------------------------------------
+Instrução 9 (BRCH: rev):
 
 ------------------------------------------------
