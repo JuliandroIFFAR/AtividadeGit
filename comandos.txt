@@ -66,3 +66,5 @@ $ git log --graph --oneline --all
 $ git commit -am "commit das imagens e comandos.txt"
 ------------------------------------------------
 Instrução 15 (BRCH: master dps do checkout):
+git add .
+git commit -m "imagens"

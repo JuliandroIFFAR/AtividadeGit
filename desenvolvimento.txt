@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+Adicionando 1 linha em cada arquivo
+=======
+Modificando arquivo revisao
+>>>>>>> revisao
