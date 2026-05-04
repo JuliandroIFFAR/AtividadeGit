@@ -1,0 +1,17 @@
+Instrução 1 - 2:
+craido arquivo "comandos.txt"
+$ git config --global user.name "Juliandro"
+$ git config --global user.email 	juliandro.2023012623@aluno.iffar.edu.br
+------------------------------------------------
+Instrução 3:
+git init
+------------------------------------------------
+Instrução 4:
+Criado os arquivos de texto (introducao, desenvolvimento e conclusao).txt
+------------------------------------------------
+Instrução 5:
+git add .
+git status
+
+
+------------------------------------------------
