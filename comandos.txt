@@ -28,5 +28,17 @@ git status
 git commit -am "Alterações em cada arquivo pela Brch:desenvolvimento"
 ------------------------------------------------
 Instrução 9 (BRCH: rev):
-$ git commit -am "enviando comandos.txt atualizado" (para trocar de branch ainda na desenv)
+$ git commit -am "enviando comandos.txt atualizado" (para trocar de branch ainda na desenv, tive que enviar de novo pois mudei e esqueci de enviar)
+$ git checkout revisao
+adicionado em introdução.txt e desenvolvimento.txt: "Modificando arquivo revisao"
+------------------------------------------------
+Instrução 10 (BRCH: rev):
+$ git commit -am "alteração de introducao e desenvolvimento modificado 1 linha na Brch:revisao"
+
+------------------------------------------------
+Instrução 11(BRCH: rev):
+git commit -am "Adicionando comandos.txt 2"
+git checkout desenvolvimento
+
+
 ------------------------------------------------
