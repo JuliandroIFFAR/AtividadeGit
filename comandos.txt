@@ -33,5 +33,9 @@ $ git checkout revisao
 adicionado em introdução.txt e desenvolvimento.txt: "Modificando arquivo revisao"
 ------------------------------------------------
 Instrução 10 (BRCH: rev):
+$ git commit -am "alteração de introducao e desenvolvimento modificado 1 linha na Brch:revisao"
+
+------------------------------------------------
+Instrução 11(BRCH: rev):
 
 ------------------------------------------------
