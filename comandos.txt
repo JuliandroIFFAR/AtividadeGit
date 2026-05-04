@@ -39,6 +39,17 @@ $ git commit -am "alteração de introducao e desenvolvimento modificado 1 linha
 Instrução 11(BRCH: rev):
 git commit -am "Adicionando comandos.txt 2"
 git checkout desenvolvimento
+$ git commit -am "adicionando comandos.txt3"
+$ git merge revisao
+RESULTADO DO COMANDO ACIMA:
+Auto-merging Introducao.txt
+CONFLICT (content): Merge conflict in Introducao.txt
+Auto-merging comandos.txt
+CONFLICT (content): Merge conflict in comandos.txt
+Auto-merging desenvolvimento.txt
+CONFLICT (content): Merge conflict in desenvolvimento.txt
+Automatic merge failed; fix conflicts and then commit the result.
+
 
 
 ------------------------------------------------
