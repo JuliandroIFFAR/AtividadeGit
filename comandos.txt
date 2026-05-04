@@ -12,6 +12,26 @@ Criado os arquivos de texto (introducao, desenvolvimento e conclusao).txt
 Instrução 5:
 git add .
 git status
-
+$ git commit -am "Adicionando os 4 primeiros arquivos txt"
+(OBS: Não vou colocar os git status se não for necessário, pois estou fazendo comandos.txt ao mesmo tempo, então esta mudando a todo momento)
+------------------------------------------------
+Instrução 6:
+git branch desenvolvimento
+git branch revisao
+------------------------------------------------
+Instrução 7:
+git checkout desenvolvimento
+Em cada arquivo: "Adicionando 1 linha em cada arquivo"
+------------------------------------------------
+Instrução 8 (BRCH: desenv):
+git status
+git commit -am "Alterações em cada arquivo pela Brch:desenvolvimento"
+------------------------------------------------
+Instrução 9 (BRCH: rev):
+$ git commit -am "enviando comandos.txt atualizado" (para trocar de branch ainda na desenv, tive que enviar de novo pois mudei e esqueci de enviar)
+$ git checkout revisao
+adicionado em introdução.txt e desenvolvimento.txt: "Modificando arquivo revisao"
+------------------------------------------------
+Instrução 10 (BRCH: rev):
 
 ------------------------------------------------
