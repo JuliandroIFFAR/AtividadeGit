@@ -57,3 +57,6 @@ $ git merge revisao
 Already up to date.
 ------------------------------------------------
 Instrução 13 (BRCH: desenv):
+$ git commit -am "Resolvido conflito, commitado"
+------------------------------------------------
+Instrução 13 (BRCH: desenv):
